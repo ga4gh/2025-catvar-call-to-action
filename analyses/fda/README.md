@@ -13,9 +13,9 @@ This analysis currently sources data from the [Molecular Oncology Almanac](https
 
 ## Download and reformat data
 
-Regulatory approvals for oncology treatments from the [U.S. Food and Drug Administration](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) involving a biomarker were downloaded from the [Molecular Oncology Almanac](https://dev.moalmanac.org), June 12th 2025 release. These approvals were formatted into a tab delimited file, [fda_indications.raw.tsv](./fda_indications.raw.tsv), containing one approval per line with the following columns:
+Regulatory approvals for oncology treatments from the [U.S. Food and Drug Administration](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) involving a biomarker were downloaded from the [Molecular Oncology Almanac](https://dev.moalmanac.org), 2026 November 5th release. These approvals were formatted into a tab delimited file, [fda_indications.raw.tsv](./fda_indications.raw.tsv), containing one approval per line with the following columns:
 
--  `application_number`: The source drug's US FDA application number.
+- `application_number`: The source drug's US FDA application number.
 - `drug_name_brand`: The brand name of the drug associated with the approval.
 - `drug_name_generic`: The generic name of the drug associated with the approval.
 - `indication`: The approval text from the US FDA.
@@ -27,6 +27,8 @@ Regulatory approvals for oncology treatments from the [U.S. Food and Drug Admini
 ```bash
 python download.py
 ```
+
+**Note**: This also takes a local version of indications.json from moalmanac-db. We removed "raw_biomarkers" from being accessible through the API, so we re-annotate that value with a local copy of the referenced file with the `--indications` argument.
 
 ## Annotate approvals for categorical variants
 
