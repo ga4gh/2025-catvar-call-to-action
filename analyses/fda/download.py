@@ -1,7 +1,7 @@
 import pandas as pd
 import requests
 
-request = "https://api.moalmanac.org/indications?organization=fda"
+request = "https://api.moalmanac.org/indications?agent_id=agent:org:fda"
 response = requests.get(url=request)
 data = response.json()
 
@@ -16,7 +16,7 @@ for indication in data["data"]:
         "application_number": doc_ext.get("regulatory_identifier"),
         "drug_name_brand": doc_ext.get("drug_name_brand"),
         "drug_name_generic": doc_ext.get("drug_name_generic"),
-        "url": document["urls"],
+        "url": document["urls"][0],
         "indication": indication["description"],
         "raw_biomarkers": (
             indication["raw_biomarkers"]
