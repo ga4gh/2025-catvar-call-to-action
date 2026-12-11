@@ -7,12 +7,17 @@ data = response.json()
 
 records = []
 for indication in data["data"]:
+    document = indication["reportedIn"][0]
+    doc_ext = {
+        extension["name"]: extension["value"]
+        for extension in document["extensions"]
+    }
     record = {
-        "application_number": indication["document"]["application_number"],
-        "drug_name_brand": indication["document"]["drug_name_brand"],
-        "drug_name_generic": indication["document"]["drug_name_generic"],
-        "url": indication["document"]["url"],
-        "indication": indication["indication"],
+        "application_number": doc_ext.get("regulatory_identifier"),
+        "drug_name_brand": doc_ext.get("drug_name_brand"),
+        "drug_name_generic": doc_ext.get("drug_name_generic"),
+        "url": document["urls"],
+        "indication": indication["description"],
         "raw_biomarkers": (
             indication["raw_biomarkers"]
             if "raw_biomarkers" in indication.keys()
