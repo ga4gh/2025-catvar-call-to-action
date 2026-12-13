@@ -6,7 +6,7 @@ categorical_variant_delimiter = "; "
 
 data = pd.read_csv(input_file, sep="\t", index_col=False)
 relevant_data = data["categorical_variants"].dropna()
-fraction = round(relevant_data.shape[0] / data.shape[0], 4)
+fraction = round(100 * relevant_data.shape[0] / data.shape[0], 2)
 
 records = []
 for index in relevant_data.index:
@@ -18,7 +18,7 @@ for index in relevant_data.index:
 
 unique = sorted(list(set(records)))
 print(
-    f"{len(relevant_data)} of {data.shape[0]} ({fraction * 100}%) oncology approvals involving a biomarker cited a genomic variant with ambiguity."
+    f"{len(relevant_data)} of {data.shape[0]} ({fraction}%) oncology approvals involving a biomarker cited a genomic variant with ambiguity."
 )
 print(f"{len(unique)} unique variants categories were observed.")
 

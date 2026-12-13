@@ -35,15 +35,22 @@ approval_columns = [
     "categorical_variants",
 ]
 
+categorical_variant_delimiter = "; "
+approval_variants = approvals["categorical_variants"].str.split(
+    categorical_variant_delimiter
+)
+
 records = []
+matched_indices = {}
 for index in variants.index:
     series = variants.loc[index, :]
     variant = str(series.loc["entity"])
 
-    relevant_approvals = approvals.loc[
-        approvals["categorical_variants"].str.contains(variant, regex=False),
-        approval_columns,
-    ]
+    # Exact match on each delimited entry; a substring match would count
+    # e.g. "IDH1 variants" inside "susceptible IDH1 variants".
+    is_match = approval_variants.apply(lambda entries: variant in entries)
+    matched_indices[variant] = approvals.index[is_match].tolist()
+    relevant_approvals = approvals.loc[is_match, approval_columns]
     relevant_approvals = relevant_approvals.to_dict("records")
 
     with pd.option_context("future.no_silent_downcasting", True):
@@ -65,3 +72,52 @@ for index in variants.index:
     )
 
 write_json(data=records, file=output)
+
+# Collapse entities that differ only by gene (e.g., BRCA1 and BRCA2), for
+# the figure. Approvals are counted once per collapsed
+# entity, even if they cite more than one of its members.
+collapse_map = {
+    "(suspected) deleterious BRCA1 variants": "(suspected) deleterious BRCA1/2 variants",
+    "(suspected) deleterious BRCA2 variants": "(suspected) deleterious BRCA1/2 variants",
+    "(suspected) deleterious gBRCA1 variants": "(suspected) deleterious gBRCA1/2 variants",
+    "(suspected) deleterious gBRCA2 variants": "(suspected) deleterious gBRCA1/2 variants",
+    "deleterious BRCA1 variants": "deleterious BRCA1/2 variants",
+    "deleterious BRCA2 variants": "deleterious BRCA1/2 variants",
+    "PDGFRA rearrangements": "PDGFRA/B rearrangements",
+    "PDGFRB rearrangements": "PDGFRA/B rearrangements",
+    "TSC1 variants": "TSC1/2 variants",
+    "TSC2 variants": "TSC1/2 variants",
+    "NTRK1 fusions": "NTRK fusions",
+    "NTRK2 fusions": "NTRK fusions",
+    "NTRK3 fusions": "NTRK fusions",
+}
+output_collapsed = "summary.collapsed.json"
+
+collapsed = {}
+for record in records:
+    variant, value = next(iter(record.items()))
+    name = collapse_map.get(variant, variant)
+    if name not in collapsed:
+        collapsed[name] = {"categories": value["categories"], "indices": []}
+    elif collapsed[name]["categories"] != value["categories"]:
+        raise ValueError(f"{variant} has different categories than {name}")
+    for approval_index in matched_indices[variant]:
+        if approval_index not in collapsed[name]["indices"]:
+            collapsed[name]["indices"].append(approval_index)
+
+collapsed_records = []
+for name, value in collapsed.items():
+    relevant_approvals = approvals.loc[
+        sorted(value["indices"]), approval_columns
+    ].to_dict("records")
+    collapsed_records.append(
+        {
+            name: {
+                "categories": value["categories"],
+                "relevant_approvals": relevant_approvals,
+                "relevant_approvals_count": len(relevant_approvals),
+            }
+        }
+    )
+
+write_json(data=collapsed_records, file=output_collapsed)

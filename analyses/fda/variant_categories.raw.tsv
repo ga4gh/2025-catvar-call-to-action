@@ -1,45 +1,54 @@
 entity
 (suspected) deleterious BRCA1 variants
 (suspected) deleterious BRCA2 variants
+(suspected) deleterious HRR gene variants
 (suspected) deleterious gBRCA1 variants
 (suspected) deleterious gBRCA2 variants
 AKT1 variants
+ALK fusions
+ALK rearrangements
 ALK variants
 BRAF V600
+BRAF fusions
 BRAF rearrangements
 EGFR exon 19 deletion variants
 EGFR exon 20 insertion variants
 EGFR variants
+ERBB2 variants
+ESR1 variants
 EZH2 variants
-FGFR1 rearrangement
+FGFR1 rearrangements
+FGFR2 fusions
 FGFR2 rearrangements
-FGFR2::v
 FLT3 variants
-HER2 (ERBB2) variants
+FLT3-ITD
 HRR gene variants
 IDH1 variants
 IDH2 variants
-KMT2A translocations
+KMT2A fusions
 KRAS variants
 MET exon 14 skipping variants
+NRAS variants
+NRG1 fusions
+NTRK1 fusions
+NTRK2 fusions
+NTRK3 fusions
 PDGFRA exon 18 variants
-PDGFRA rearrangement
-PDGFRB rearrangement
+PDGFRA rearrangements
+PDGFRB rearrangements
 PIK3CA variants
 PTEN variants
+RET fusions
 RET variants
+ROS1 fusions
+ROS1 variants
 TSC1 variants
 TSC2 variants
+activating ERBB2 TKD variants
 deleterious BRCA1 variants
 deleterious BRCA2 variants
 non-resistant EGFR variants
+sensitizing EGFR variants
 susceptible FGFR3 variants
 susceptible IDH1 variants
-v::ALK
-v::BRAF
-v::NRG1
-v::NTRK1
-v::NTRK2
-v::NTRK3
-v::RET
-v::ROS1
+susceptible NPM1 variants
