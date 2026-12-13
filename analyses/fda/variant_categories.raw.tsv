@@ -14,7 +14,6 @@ BRAF rearrangements
 EGFR exon 19 deletion variants
 EGFR exon 20 insertion variants
 EGFR variants
-ERBB2 variants
 ESR1 variants
 EZH2 variants
 FGFR1 rearrangements
@@ -45,6 +44,7 @@ ROS1 variants
 TSC1 variants
 TSC2 variants
 activating ERBB2 TKD variants
+activating ERBB2 variants
 deleterious BRCA1 variants
 deleterious BRCA2 variants
 non-resistant EGFR variants

@@ -3,6 +3,7 @@
     "(suspected) deleterious BRCA1 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": true,
@@ -63,6 +64,7 @@
     "(suspected) deleterious BRCA2 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": true,
@@ -132,6 +134,7 @@
     "(suspected) deleterious HRR gene variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": true,
@@ -156,6 +159,7 @@
     "(suspected) deleterious gBRCA1 variants": {
       "categories": {
         "allele_origin": true,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": true,
@@ -216,6 +220,7 @@
     "(suspected) deleterious gBRCA2 variants": {
       "categories": {
         "allele_origin": true,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": true,
@@ -276,6 +281,7 @@
     "AKT1 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -300,6 +306,7 @@
     "ALK fusions": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -396,6 +403,7 @@
     "ALK rearrangements": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -429,6 +437,7 @@
     "ALK variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -552,6 +561,7 @@
     "BRAF V600": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": true,
         "pathogenicity": false,
@@ -594,6 +604,7 @@
     "BRAF fusions": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -618,6 +629,7 @@
     "BRAF rearrangements": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -642,6 +654,7 @@
     "EGFR exon 19 deletion variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": true,
         "pathogenicity": false,
@@ -756,6 +769,7 @@
     "EGFR exon 20 insertion variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": true,
         "pathogenicity": false,
@@ -807,6 +821,7 @@
     "EGFR variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -936,33 +951,10 @@
     }
   },
   {
-    "ERBB2 variants": {
-      "categories": {
-        "allele_origin": false,
-        "gene": true,
-        "location": false,
-        "pathogenicity": false,
-        "tx_susceptibility": false,
-        "variant_type": false
-      },
-      "relevant_approvals": [
-        {
-          "application_number": "BLA761139",
-          "drug_name_brand": "Enhertu",
-          "drug_name_generic": "trastuzumab deruxtecan",
-          "indication": "ENHERTU is a HER2-directed antibody and topoisomerase inhibitor conjugate indicated for the treatment of adult patients with unresectable or metastatic non-small cell lung cancer (NSCLC) whose tumors have activating HER2 (ERBB2) mutations, as detected by an FDA-authorized test, and who have received a prior systemic therapy. These indications are approved under accelerated approval based on objective response rate and duration of response. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial.",
-          "raw_biomarkers": "HER2 (ERBB2) mutations",
-          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761139s041s043lbl.pdf",
-          "categorical_variants": "ERBB2 variants"
-        }
-      ],
-      "relevant_approvals_count": 1
-    }
-  },
-  {
     "ESR1 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1005,6 +997,7 @@
     "EZH2 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1029,6 +1022,7 @@
     "FGFR1 rearrangements": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1053,6 +1047,7 @@
     "FGFR2 fusions": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1095,6 +1090,7 @@
     "FGFR2 rearrangements": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1137,6 +1133,7 @@
     "FLT3 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1170,6 +1167,7 @@
     "FLT3-ITD": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1194,6 +1192,7 @@
     "HRR gene variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1218,6 +1217,7 @@
     "IDH1 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1242,6 +1242,7 @@
     "IDH2 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1275,6 +1276,7 @@
     "KMT2A fusions": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1299,6 +1301,7 @@
     "KRAS variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1377,6 +1380,7 @@
     "MET exon 14 skipping variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": true,
         "pathogenicity": false,
@@ -1410,6 +1414,7 @@
     "NRAS variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1452,6 +1457,7 @@
     "NRG1 fusions": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1494,6 +1500,7 @@
     "NTRK1 fusions": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1536,6 +1543,7 @@
     "NTRK2 fusions": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1578,6 +1586,7 @@
     "NTRK3 fusions": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1620,6 +1629,7 @@
     "PDGFRA exon 18 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": true,
         "pathogenicity": false,
@@ -1644,6 +1654,7 @@
     "PDGFRA rearrangements": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1668,6 +1679,7 @@
     "PDGFRB rearrangements": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1692,6 +1704,7 @@
     "PIK3CA variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1743,6 +1756,7 @@
     "PTEN variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1767,6 +1781,7 @@
     "RET fusions": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1827,6 +1842,7 @@
     "RET variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1851,6 +1867,7 @@
     "ROS1 fusions": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1902,6 +1919,7 @@
     "ROS1 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1935,6 +1953,7 @@
     "TSC1 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -1968,6 +1987,7 @@
     "TSC2 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -2001,9 +2021,10 @@
     "activating ERBB2 TKD variants": {
       "categories": {
         "allele_origin": false,
+        "function": true,
         "gene": true,
         "location": true,
-        "pathogenicity": true,
+        "pathogenicity": false,
         "tx_susceptibility": false,
         "variant_type": false
       },
@@ -2031,9 +2052,35 @@
     }
   },
   {
+    "activating ERBB2 variants": {
+      "categories": {
+        "allele_origin": false,
+        "function": true,
+        "gene": true,
+        "location": false,
+        "pathogenicity": false,
+        "tx_susceptibility": false,
+        "variant_type": false
+      },
+      "relevant_approvals": [
+        {
+          "application_number": "BLA761139",
+          "drug_name_brand": "Enhertu",
+          "drug_name_generic": "trastuzumab deruxtecan",
+          "indication": "ENHERTU is a HER2-directed antibody and topoisomerase inhibitor conjugate indicated for the treatment of adult patients with unresectable or metastatic non-small cell lung cancer (NSCLC) whose tumors have activating HER2 (ERBB2) mutations, as detected by an FDA-authorized test, and who have received a prior systemic therapy. These indications are approved under accelerated approval based on objective response rate and duration of response. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial.",
+          "raw_biomarkers": "HER2 (ERBB2) mutations",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761139s041s043lbl.pdf",
+          "categorical_variants": "activating ERBB2 variants"
+        }
+      ],
+      "relevant_approvals_count": 1
+    }
+  },
+  {
     "deleterious BRCA1 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": true,
@@ -2067,6 +2114,7 @@
     "deleterious BRCA2 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": true,
@@ -2100,6 +2148,7 @@
     "non-resistant EGFR variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -2124,6 +2173,7 @@
     "sensitizing EGFR variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -2157,6 +2207,7 @@
     "susceptible FGFR3 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -2181,6 +2232,7 @@
     "susceptible IDH1 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,
@@ -2241,6 +2293,7 @@
     "susceptible NPM1 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": false,

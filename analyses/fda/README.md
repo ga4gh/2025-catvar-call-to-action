@@ -64,7 +64,8 @@ The previously generated file of variant categories, [variant_categories.raw.tsv
 - `allele_origin` - specifies an allele origin (e.g., germline).
 - `gene` - specifies an involved gene or named gene set.
 - `location` - specifies a location within the gene, such as an exon (e.g., _EGFR_ exon 19), a codon (e.g., _BRAF_ V600), or a protein domain (e.g., _ERBB2_ tyrosine kinase domain), but not the resulting change.
-- `pathogenicity` - specifies a functional or pathogenicity requirement (e.g., deleterious, activating).
+- `function` - specifies a functional effect on the gene product (e.g., activating).
+- `pathogenicity` - specifies a pathogenicity requirement (e.g., deleterious, suspected deleterious).
 - `tx_susceptibility` - specifies a therapeutic response requirement (e.g., susceptible, sensitizing, non-resistant).
 - `variant_type` - specifies the type of genomic variation (e.g., deletion, insertion, internal tandem duplication, rearrangement, fusion).
 
@@ -84,6 +85,7 @@ For example:
     "(suspected) deleterious BRCA1 variants": {
       "categories": {
         "allele_origin": false,
+        "function": false,
         "gene": true,
         "location": false,
         "pathogenicity": true,
@@ -134,3 +136,14 @@ The figures follow _Nature_'s [formatting guide](https://www.nature.com/nature/f
 ```bash
 jupyter nbconvert --to notebook --execute --inplace visualize_categories.ipynb
 ```
+
+## Assess expressibility in Cat-VRS
+
+[variant_categories.constraints.tsv](./variant_categories.constraints.tsv) records whether each categorical variant in [variant_categories.annotated.tsv](./variant_categories.annotated.tsv) can be expressed with Cat-VRS constraints. It has one row per `entity`, in the same order, and these columns:
+
+- One column per Cat-VRS constraint (`feature_context`, `defining_location`, `defining_allele`, `copy_count`, `copy_change`, `function`), populated with `TRUE` if the constraint is used to express a property of the categorical variant.
+- `expressibility` - `fully expressible` if every property in [variant_categories.annotated.tsv](./variant_categories.annotated.tsv) is captured by a constraint, `partially expressible` if at least one is not, and `not yet expressible` if none are.
+- `gap` - the properties not captured by a constraint, `; `-delimited.
+
+Properties were mapped to constraints as follows: `gene` to `feature_context`, `location` to `defining_location`, and `function` to `function`. Specific variant types (fusion, rearrangement, deletion, insertion, internal tandem duplication, exon skipping) are not captured by a current constraint. `allele_origin`, `pathogenicity`, and `tx_susceptibility` depend on evidence or context beyond the variant, so they are listed as gaps and treated as properties of knowledge statements. This file is a first pass and is expected to be reviewed by hand.
+
