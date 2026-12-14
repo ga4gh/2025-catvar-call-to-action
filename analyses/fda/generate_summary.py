@@ -16,6 +16,7 @@ def write_json(data, file):
 
 approvals_annotated = "fda_indications.annotated.tsv"
 variants_annotated = "variant_categories.annotated.tsv"
+variants_constraints = "variant_categories.constraints.tsv"
 
 output = "summary.json"
 
@@ -24,6 +25,12 @@ approvals = approvals.loc[
     approvals["categorical_variants"].dropna().index, :
 ].reset_index(drop=True)
 variants = pd.read_csv(variants_annotated, sep="\t", index_col=False)
+expressibility = pd.read_csv(variants_constraints, sep="\t", index_col="categorical variant")[
+    "expressibility"
+]
+missing = set(variants["entity"]) - set(expressibility.index)
+if missing:
+    raise ValueError(f"Missing from {variants_constraints}: {sorted(missing)}")
 
 approval_columns = [
     "application_number",
@@ -61,6 +68,7 @@ for index in variants.index:
     record = {
         variant: {
             "categories": categories,
+            "cat_vrs_expressibility": expressibility.loc[variant],
             "relevant_approvals": relevant_approvals,
             "relevant_approvals_count": len(relevant_approvals),
         }
@@ -98,9 +106,15 @@ for record in records:
     variant, value = next(iter(record.items()))
     name = collapse_map.get(variant, variant)
     if name not in collapsed:
-        collapsed[name] = {"categories": value["categories"], "indices": []}
+        collapsed[name] = {
+            "categories": value["categories"],
+            "cat_vrs_expressibility": value["cat_vrs_expressibility"],
+            "indices": [],
+        }
     elif collapsed[name]["categories"] != value["categories"]:
         raise ValueError(f"{variant} has different categories than {name}")
+    elif collapsed[name]["cat_vrs_expressibility"] != value["cat_vrs_expressibility"]:
+        raise ValueError(f"{variant} has different Cat-VRS expressibility than {name}")
     for approval_index in matched_indices[variant]:
         if approval_index not in collapsed[name]["indices"]:
             collapsed[name]["indices"].append(approval_index)
@@ -114,6 +128,7 @@ for name, value in collapsed.items():
         {
             name: {
                 "categories": value["categories"],
+                "cat_vrs_expressibility": value["cat_vrs_expressibility"],
                 "relevant_approvals": relevant_approvals,
                 "relevant_approvals_count": len(relevant_approvals),
             }

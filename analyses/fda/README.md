@@ -71,7 +71,7 @@ The previously generated file of variant categories, [variant_categories.raw.tsv
 
 ## Create summary file
 
-Next, a json file was created to summarize findings to an output file called [summary.json](./summary.json), using both [fda_indications.annotated.tsv](./fda_indications.annotated.tsv) and [variant_categories.annotated.tsv](./variant_categories.annotated.tsv). Approvals are matched to a categorical variant only when it is one of the exact `; `-delimited entries in `categorical_variants`. The top level of the file are categories of variation (the column `entity` from [variant_categories.annotated.tsv](./variant_categories.annotated.tsv)), with nested keys for `categories` (list), `approval_count` (integer), and `approvals` (list of dictionaries). 
+Next, a json file was created to summarize findings to an output file called [summary.json](./summary.json), using [fda_indications.annotated.tsv](./fda_indications.annotated.tsv), [variant_categories.annotated.tsv](./variant_categories.annotated.tsv), and [variant_categories.constraints.tsv](./variant_categories.constraints.tsv). Approvals are matched to a categorical variant only when it is one of the exact `; `-delimited entries in `categorical_variants`. The top level of the file are categories of variation (the column `entity` from [variant_categories.annotated.tsv](./variant_categories.annotated.tsv)), with nested keys for `categories` (dictionary of booleans), `cat_vrs_expressibility` (string), `relevant_approvals` (list of dictionaries), and `relevant_approvals_count` (integer). 
 
 ```bash
 python generate_summary.py
@@ -92,6 +92,7 @@ For example:
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA216793",
@@ -126,7 +127,7 @@ The merges are defined by `collapse_map` in [generate_summary.py](./generate_sum
 
 ## Create visualization
 
-Two figures were generated with the Jupyter notebook [visualize_categories.ipynb](./visualize_categories.ipynb) from [summary.collapsed.json](./summary.collapsed.json). Each plots the observed categorical variants against the categories they are constrained by as a grid, with the number of US FDA approvals that cite each categorical variant as a bar plot alongside. Categorical variants are grouped by the categories they are flagged for, so that variants with the same pattern sit together, and then alphabetized.
+Two figures were generated with the Jupyter notebook [visualize_categories.ipynb](./visualize_categories.ipynb) from [summary.collapsed.json](./summary.collapsed.json). Each plots the observed categorical variants against the categories they are constrained by as a grid, with the number of US FDA approvals that cite each categorical variant as a bar plot alongside. Categorical variants are sorted with those fully expressible in Cat-VRS first, then those partially expressible. Within each group, they are grouped by the categories they are flagged for, so that variants with the same pattern sit together, and then alphabetized. A separate row (or column), set slightly apart from the grid, shows whether each categorical variant is fully or partially expressible in Cat-VRS (see [Assess expressibility in Cat-VRS](#assess-expressibility-in-cat-vrs)).
 
 - [fda_categorical_variants/](./fda_categorical_variants/) - double column (183 mm wide), with categorical variants as columns and category labels shown.
 - [fda_categorical_variants.hide_categories/](./fda_categorical_variants.hide_categories/) - single column (89 mm wide), with categorical variants as rows and category labels hidden.
@@ -139,11 +140,18 @@ jupyter nbconvert --to notebook --execute --inplace visualize_categories.ipynb
 
 ## Assess expressibility in Cat-VRS
 
-[variant_categories.constraints.tsv](./variant_categories.constraints.tsv) records whether each categorical variant in [variant_categories.annotated.tsv](./variant_categories.annotated.tsv) can be expressed with Cat-VRS constraints. It has one row per `entity`, in the same order, and these columns:
+[variant_categories.constraints.tsv](./variant_categories.constraints.tsv) records whether each categorical variant can be expressed with Cat-VRS constraints. It has one row per categorical variant (`categorical variant`, matching `entity` in [variant_categories.annotated.tsv](./variant_categories.annotated.tsv)) and these columns:
 
-- One column per Cat-VRS constraint (`feature_context`, `defining_location`, `defining_allele`, `copy_count`, `copy_change`, `function`), populated with `TRUE` if the constraint is used to express a property of the categorical variant.
-- `expressibility` - `fully expressible` if every property in [variant_categories.annotated.tsv](./variant_categories.annotated.tsv) is captured by a constraint, `partially expressible` if at least one is not, and `not yet expressible` if none are.
-- `gap` - the properties not captured by a constraint, `; `-delimited.
+- One column per Cat-VRS constraint (`defining_allele`, `defining_location`, `copy_count`, `copy_change`, `feature_context`, `function`, `adjacency`, `oncogenicity`, `pathogenicity`), populated with `TRUE` if the constraint is used to express the categorical variant.
+- `expressibility` - `fully expressible` if every defining property is captured by a constraint, `partially expressible` if at least one is not, and `not yet expressible` if none are.
+- `gap` - the property that is not captured by a constraint.
 
-Properties were mapped to constraints as follows: `gene` to `feature_context`, `location` to `defining_location`, and `function` to `function`. Specific variant types (fusion, rearrangement, deletion, insertion, internal tandem duplication, exon skipping) are not captured by a current constraint. `allele_origin`, `pathogenicity`, and `tx_susceptibility` depend on evidence or context beyond the variant, so they are listed as gaps and treated as properties of knowledge statements. This file is a first pass and is expected to be reviewed by hand.
+Genes are expressed with `feature_context`, exons, codons, and domains with `defining_location`, fusions with `adjacency`, activating variants with `function`, and deleterious variants with `pathogenicity`. The remaining gaps fall into three groups:
 
+- Variant types without a matching constraint: rearrangements, deletions (_EGFR_ exon 19), insertions (_EGFR_ exon 20), exon skipping (_MET_ exon 14), and internal tandem duplications (_FLT3_).
+- Properties that depend on evidence or context beyond the variant: allele origin (germline _BRCA1/2_) and therapeutic susceptibility (e.g., susceptible _IDH1_). These are noted as `(va-spec)`, as they are in scope of the GA4GH Variant Annotation Specification rather than Cat-VRS, and are counted as partially expressible.
+- Co-occurring variants across a named gene set (HRR genes).
+
+Of the 53 categorical variants, 34 are fully expressible and 19 are partially expressible. 71 of the 115 approvals cite only fully expressible categorical variants.
+
+[generate_summary.py](./generate_summary.py) copies `expressibility` into both summary files as `cat_vrs_expressibility`, and stops with an error if a categorical variant is missing from this file or if merged categorical variants differ in expressibility.

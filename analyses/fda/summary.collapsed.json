@@ -10,6 +10,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA216793",
@@ -80,6 +81,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA208558",
@@ -105,6 +107,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA214876",
@@ -166,6 +169,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA218197",
@@ -191,6 +195,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA208434",
@@ -288,6 +293,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "BLA125554",
@@ -322,6 +328,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "BLA761034",
@@ -446,6 +453,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "BLA761034",
@@ -489,6 +497,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA217700",
@@ -514,6 +523,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA217700",
@@ -539,6 +549,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA211288",
@@ -654,6 +665,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "BLA761210",
@@ -706,6 +718,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "BLA761034",
@@ -839,6 +852,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA217639",
@@ -882,6 +896,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA211723",
@@ -907,6 +922,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA213736",
@@ -932,6 +948,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA214801",
@@ -975,6 +992,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA214801",
@@ -1018,6 +1036,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA211349",
@@ -1052,6 +1071,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA216993",
@@ -1077,6 +1097,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA211651",
@@ -1102,6 +1123,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA218784",
@@ -1127,6 +1149,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA209606",
@@ -1161,6 +1184,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA218944",
@@ -1186,6 +1210,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "BLA125084",
@@ -1265,6 +1290,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA213591",
@@ -1299,6 +1325,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "BLA125147",
@@ -1342,6 +1369,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "BLA761352",
@@ -1385,6 +1413,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA212725",
@@ -1428,6 +1457,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA212608",
@@ -1453,6 +1483,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA021588",
@@ -1478,6 +1509,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA212526",
@@ -1530,6 +1562,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA218197",
@@ -1555,6 +1588,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA213721",
@@ -1616,6 +1650,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA213246",
@@ -1641,6 +1676,7 @@
         "tx_susceptibility": false,
         "variant_type": true
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA202570",
@@ -1693,6 +1729,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "BLA761097",
@@ -1727,6 +1764,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA022334",
@@ -1761,6 +1799,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA219042",
@@ -1795,6 +1834,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "BLA761139",
@@ -1820,6 +1860,7 @@
         "tx_susceptibility": false,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "fully expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA209115",
@@ -1854,6 +1895,7 @@
         "tx_susceptibility": true,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA201292",
@@ -1879,6 +1921,7 @@
         "tx_susceptibility": true,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "BLA761069",
@@ -1913,6 +1956,7 @@
         "tx_susceptibility": true,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA212018",
@@ -1938,6 +1982,7 @@
         "tx_susceptibility": true,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA211192",
@@ -1999,6 +2044,7 @@
         "tx_susceptibility": true,
         "variant_type": false
       },
+      "cat_vrs_expressibility": "partially expressible",
       "relevant_approvals": [
         {
           "application_number": "NDA218944",

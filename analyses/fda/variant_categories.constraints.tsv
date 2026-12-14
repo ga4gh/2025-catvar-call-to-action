@@ -1,40 +1,40 @@
 categorical variant	defining_allele	defining_location	copy_count	copy_change	feature_context	function	adjacency	oncogenicity	pathogenicity	expressibility	gap
 (suspected) deleterious BRCA1 variants					TRUE				TRUE	fully expressible	
 (suspected) deleterious BRCA2 variants					TRUE				TRUE	fully expressible	
+(suspected) deleterious gBRCA1 variants					TRUE				TRUE	partially expressible	allele origin (va-spec)
+(suspected) deleterious gBRCA2 variants					TRUE				TRUE	partially expressible	allele origin (va-spec)
 (suspected) deleterious HRR gene variants					TRUE				TRUE	partially expressible	co-occurring
-(suspected) deleterious gBRCA1 variants					TRUE				TRUE	fully expressible	allele origin (va-spec)
-(suspected) deleterious gBRCA2 variants					TRUE				TRUE	fully expressible	allele origin (va-spec)
 AKT1 variants					TRUE					fully expressible	
 ALK fusions					TRUE		TRUE			fully expressible	
-ALK rearrangements					TRUE		TRUE			partially expressible	variant type: rearrangement
+HRR gene variants					TRUE					partially expressible	co-occurring
 ALK variants					TRUE					fully expressible	
 BRAF V600		TRUE			TRUE					fully expressible	
 BRAF fusions					TRUE		TRUE			fully expressible	
-BRAF rearrangements					TRUE		TRUE			partially expressible	variant type: rearrangement
-EGFR exon 19 deletion variants		TRUE			TRUE					partially expressible	variant type: deletion
-EGFR exon 20 insertion variants		TRUE			TRUE					partially expressible	variant type: insertion
+non-resistant EGFR variants					TRUE					partially expressible	therapeutic susceptibility (va-spec)
+sensitizing EGFR variants					TRUE					partially expressible	therapeutic susceptibility (va-spec)
+susceptible FGFR3 variants					TRUE					partially expressible	therapeutic susceptibility (va-spec)
 EGFR variants					TRUE					fully expressible	
 ESR1 variants					TRUE					fully expressible	
 EZH2 variants					TRUE					fully expressible	
-FGFR1 rearrangements					TRUE		TRUE			partially expressible	variant type: rearrangement
+susceptible IDH1 variants					TRUE					partially expressible	therapeutic susceptibility (va-spec)
 FGFR2 fusions					TRUE		TRUE			fully expressible	
-FGFR2 rearrangements					TRUE		TRUE			partially expressible	variant type: rearrangement
+susceptible NPM1 variants					TRUE					partially expressible	therapeutic susceptibility (va-spec)
 FLT3 variants					TRUE					fully expressible	
-FLT3-ITD		TRUE			TRUE					partially expressible	variant type: internal tandem duplication
-HRR gene variants					TRUE					partially expressible	co-occurring
+EGFR exon 19 deletion variants		TRUE			TRUE					partially expressible	variant type: deletion
+MET exon 14 skipping variants		TRUE			TRUE					partially expressible	variant type: exon skipping
 IDH1 variants					TRUE					fully expressible	
 IDH2 variants					TRUE					fully expressible	
 KMT2A fusions					TRUE		TRUE			fully expressible	
 KRAS variants					TRUE					fully expressible	
-MET exon 14 skipping variants		TRUE			TRUE					partially expressible	variant type: exon skipping
+EGFR exon 20 insertion variants		TRUE			TRUE					partially expressible	variant type: insertion
 NRAS variants					TRUE					fully expressible	
 NRG1 fusions					TRUE		TRUE			fully expressible	
 NTRK1 fusions					TRUE		TRUE			fully expressible	
 NTRK2 fusions					TRUE		TRUE			fully expressible	
 NTRK3 fusions					TRUE		TRUE			fully expressible	
 PDGFRA exon 18 variants		TRUE			TRUE					fully expressible	
-PDGFRA rearrangements					TRUE		TRUE			partially expressible	variant type: rearrangement
-PDGFRB rearrangements					TRUE		TRUE			partially expressible	variant type: rearrangement
+FLT3-ITD		TRUE			TRUE					partially expressible	variant type: internal tandem duplication
+ALK rearrangements					TRUE		TRUE			partially expressible	variant type: rearrangement
 PIK3CA variants					TRUE					fully expressible	
 PTEN variants					TRUE					fully expressible	
 RET fusions					TRUE		TRUE			fully expressible	
@@ -47,8 +47,8 @@ activating ERBB2 TKD variants		TRUE			TRUE	TRUE				fully expressible
 activating ERBB2 variants					TRUE	TRUE				fully expressible	
 deleterious BRCA1 variants					TRUE				TRUE	fully expressible	
 deleterious BRCA2 variants					TRUE				TRUE	fully expressible	
-non-resistant EGFR variants					TRUE					partially expressible	therapeutic susceptibility (va-spec)
-sensitizing EGFR variants					TRUE					partially expressible	therapeutic susceptibility (va-spec)
-susceptible FGFR3 variants					TRUE					partially expressible	therapeutic susceptibility (va-spec)
-susceptible IDH1 variants					TRUE					partially expressible	therapeutic susceptibility (va-spec)
-susceptible NPM1 variants					TRUE					partially expressible	therapeutic susceptibility (va-spec)
+BRAF rearrangements					TRUE		TRUE			partially expressible	variant type: rearrangement
+FGFR1 rearrangements					TRUE		TRUE			partially expressible	variant type: rearrangement
+FGFR2 rearrangements					TRUE		TRUE			partially expressible	variant type: rearrangement
+PDGFRA rearrangements					TRUE		TRUE			partially expressible	variant type: rearrangement
+PDGFRB rearrangements					TRUE		TRUE			partially expressible	variant type: rearrangement
