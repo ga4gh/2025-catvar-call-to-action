@@ -1,1 +1,1 @@
-![Supplementary Fig. 1](supp-fig-1.png)
+![Supplementary Figure 1](supp-fig-1.svg)
